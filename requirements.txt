@@ -1,0 +1,7 @@
+pypdf>=4.0
+langchain-text-splitters>=0.2
+sentence-transformers>=3.0
+chromadb>=0.5
+ollama>=0.3
+streamlit>=1.36
+pandas>=2.0

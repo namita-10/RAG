@@ -1,0 +1,8 @@
+[
+  {
+    "question": "REPLACE: a question answerable from your documents",
+    "expected_answer": "REPLACE: the reference answer in one or two sentences",
+    "expected_source": "your_file.pdf",
+    "keywords": ["key", "terms", "that", "must", "appear"]
+  }
+]
